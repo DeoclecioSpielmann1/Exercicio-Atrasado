@@ -1,0 +1,117 @@
+/* Estilos básicos para a página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 80px; /* Adiciona espaço para o cabeçalho fixo */
+    background-color: #f4f4f4;
+}
+
+.content {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Cabeçalho Fixo --- */
+.header-fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2c3e50; /* Cor mais escura para o cabeçalho */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Botão "Voltar ao Topo" --- */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #3498db; /* Cor azul */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    z-index: 999;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #2980b9;
+}
+
+/* --- Resumo (position: absolute) --- */
+.absolute-container {
+    position: relative;
+    margin: 40px 0;
+    padding: 20px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+}
+
+.modal {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #ecf0f1;
+    border: 1px solid #bdc3c7;
+    padding: 15px;
+    z-index: 10;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Estilos da Tabela de Relatório --- */
+.report-table {
+    width: 100%;
+    border-collapse: collapse; /* Remove o espaço entre as bordas das células */
+    margin-top: 30px;
+}
+
+.report-table thead th {
+    background-color: #34495e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid #2c3e50;
+}
+
+.report-table tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.report-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.report-table tbody td {
+    padding: 12px;
+}
+
+.entrada {
+    color: #27ae60; /* Cor verde para entradas */
+    font-weight: bold;
+}
+footer {
+    text-align: center;
+    padding: 0,5px;
+    background-color: #2c2d50; /* Cor do rodapé */
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.saida {
+    color: #e74c3c; /* Cor vermelha para saídas */
+    font-weight: bold;
+}
